@@ -1,0 +1,26 @@
+<!-- res/layout/custom_toast.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/toast_container"
+    android:orientation="horizontal"
+    android:padding="16dp"
+    android:background="@drawable/toast_background"
+    android:gravity="center_vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+<ImageView
+android:id="@+id/toast_icon"
+android:src="@mipmap/waring"
+    android:layout_width="24dp"
+    android:layout_height="24dp"
+    android:layout_marginEnd="8dp"/>
+
+    <!-- Toast文本 -->
+<TextView
+android:id="@+id/toast_message"
+android:text="未找到相关新闻"
+android:textColor="@android:color/background_dark"
+android:textSize="14sp"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"/>
+    </LinearLayout>

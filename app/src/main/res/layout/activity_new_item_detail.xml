@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/background_pattern"
+    tools:context=".NewItemDetailsActivity">
+
+<androidx.appcompat.widget.Toolbar
+android:id="@+id/toolbar"
+android:layout_width="match_parent"
+android:layout_height="80dp"
+android:background="@color/red"
+android:elevation="4dp"
+app:contentInsetStart="16dp"
+app:navigationIcon="@drawable/baseline_arrow_back_24"
+app:title="头条新闻"
+app:titleTextAppearance="@style/ToolbarTitleStyle"
+app:titleTextColor="@color/white"
+android:paddingTop="25dp" />
+
+<androidx.cardview.widget.CardView
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:layout_margin="1dp"
+app:cardCornerRadius="16dp"
+    app:cardElevation="6dp"
+    app:contentPadding="16dp">
+
+<WebView
+android:id="@+id/webview"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:background="@android:color/transparent"
+    android:scrollbarStyle="insideInset"
+    android:scrollbarThumbVertical="@drawable/scrollbar_thumb"
+    android:scrollbarTrackVertical="@drawable/scrollbar_track" />
+
+    </androidx.cardview.widget.CardView>
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
